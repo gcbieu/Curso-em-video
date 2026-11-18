@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 4.7</title>
+</head>
+<body>
+    <h1>Programa Par ou Ímpar</h1>
+    <p>Número: <input type="number" id="numero"></p>
+    <button onclick="verificarParOuImpar()">Verificar</button>
+    <p id="resultado"></p>
+
+    <script>
+        function verificarParOuImpar() {
+            let numero = document.getElementById("numero").value;
+            let resultado = document.getElementById("resultado");
+
+            if (numero % 2 === 0) {
+                resultado.textContent = "O número é par.";
+            } else {
+                resultado.textContent = "O número é ímpar.";
+            }
+        }
+    </script>
+</body>
+</html>

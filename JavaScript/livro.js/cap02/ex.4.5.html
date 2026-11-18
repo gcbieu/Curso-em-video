@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Exemplo 4.5</title>
+</head>
+<body>
+    <h1>Programa Raiz Quadrada</h1>
+    <img src="digital-calculator-icon-on-transparent-background-png (1).webp" alt="Raiz Quadrada" width="200">
+    <form>
+        <p>Número: <input type="number" id="numero" name="numero"></p>
+        <input type="submit" value="Calcular Raiz Quadrada">
+    </form>
+    <h3></h3>
+
+    <script>
+const frm = document.querySelector("form")
+const resp1 = document.querySelector("h3")
+
+frm.addEventListener("submit", (e) => {
+    e.preventDefault()
+    const num = Number(frm.numero.value)
+const raiz = Math.sqrt(num)
+if (Number.isInteger(raiz)) {
+    resp1.innerText = `Raiz: ${raiz}`
+} else {
+    resp1.innerText = `Não há raiz exata para ${num}`
+}
+})
+    </script>
+</body>
+</html>
