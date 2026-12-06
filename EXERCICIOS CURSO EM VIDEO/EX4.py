@@ -1,0 +1,8 @@
+n = input('Digite algo; ')
+print('so tem espaços?', n.isspace())
+print('é um número?', n.isnumeric())
+print('é alfabeto?', n.isalpha())
+print('é alfanumérico?', n.isalnum())
+print('é maiúsclo?', n.isupper())
+print('é minusculo?', n.islower())
+print('está capitalizada?', n.istitle())
