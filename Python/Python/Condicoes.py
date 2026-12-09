@@ -6,3 +6,12 @@ else:
     print('Carro velho')
 print('--FIM--')
 
+
+"""
+if carro.esquerda():
+
+elif carro.direita():
+
+else:
+
+"""

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 4.6</title>
+</head>
+<body>
+    <img src="ing/OIP.jpg" alt="Caixa eletronico" width="150">
+    <h1>Programa Caixa Eletrônico</h1>
+    <form>
+        <p>Valor do saque: <input type="number" id="valor" name="valor"></p>
+        <input type="submit" value="Exibir notas para saque">
+    </form>
+    <h2 id="resp1"></h2>
+    <h3 id="resp2"></h3>
+    <h4 id="resp3"></h4>
+
+    <script>
+const frm = document.querySelector("form")
+const resp1 = document.querySelector("#resp1")
+const resp2 = document.querySelector("#resp2")
+const resp3 = document.querySelector("#resp3")
+
+frm.addEventListener("submit", (e) => {
+    e.preventDefault()
+    const saque = Number(frm.valor.value)
+    if (saque % 10 !== 0) {
+alert ("Valor inválido para notas disponíveis (R$10, 50,100)")
+frm.valor.focus()
+return
+    }
+        const notas100 = Math.floor(saque / 100)
+        let restante = saque % 100
+        const notas50 = Math.floor(restante / 50)
+        restante = restante % 50
+        const notas10 = Math.floor(restante / 10)
+if (notas100 > 0) {
+    resp1.innerText = `Notas de R$100: ${notas100}`
+}
+if (notas50 > 0) {
+    resp2.innerText = `Notas de R$50: ${notas50}`
+}
+if (notas10 > 0){
+    resp3.innerText = `Notas de R$10: ${notas10}`
+}
+
+})
+    </script>
+
+</body>
+</html>

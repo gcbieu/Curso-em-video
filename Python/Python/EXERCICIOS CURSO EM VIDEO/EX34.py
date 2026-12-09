@@ -1,4 +1,5 @@
 salario = float(input('Digite seu salario: ').strip())
+
 aumento1 = salario * 0.10
 aumento2 = salario * 0.15
 
