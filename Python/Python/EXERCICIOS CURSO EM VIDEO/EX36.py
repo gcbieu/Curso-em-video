@@ -9,4 +9,4 @@ limite = valor_salario * 0.30
 if parcela > limite:
     print('Empréstimo negado! Parcela de R${parcela:.2f} passa do limite de R${limite:.2f}')
 else:
-    print(f'Emprestimo de R${parcela:.2f} Aprovado')
+    print(f'Emprestimo de R${parcela:.2f} Aprovado!')
